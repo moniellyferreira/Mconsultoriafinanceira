@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Consultoria Financeira | Estratégia e Resultados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bege-light: #FDFBF7;
+            --bege-medium: #F7F3ED;
+            --taupe-claro: #A68A78;
+            --cinza-suave: #666666;
+            --marrom-dark: #281B10;
+        }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bege-light); color: var(--marrom-dark); overflow-x: hidden; }
+        
+        .letra-metodo { 
+            color: var(--taupe-claro); 
+            opacity: 0.35;
+            font-size: 3.5rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            display: block;
+            text-align: center;
+        }
+
+        .elegant-card { background: #FFFFFF; border: 1px solid rgba(166, 138, 120, 0.1); transition: all 0.5s ease; }
+        .elegant-card:hover { border-color: var(--taupe-claro); transform: translateY(-5px); box-shadow: 0 15px 30px rgba(166, 138, 120, 0.05);}
+        
+        .photo-frame { position: relative; z-index: 1; }
+        .photo-frame::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: -10px;
+            bottom: -10px;
+            border: 1px solid var(--taupe-claro);
+            z-index: -1;
+            opacity: 0.5;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--taupe-claro), transparent);
+            opacity: 0.2;
+            width: 80%;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="selection:bg-[var(--taupe-claro)] selection:text-white">
+
+    <!-- Navbar Responsiva -->
+    <nav class="fixed w-full z-50 bg-[var(--bege-light)]/90 backdrop-blur-md border-b border-[var(--taupe-claro)]/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
+            <div class="flex space-x-4 md:space-x-10 text-[8px] md:text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--cinza-suave)]">
+                <a href="#inicio" class="hover:text-[var(--taupe-claro)] transition">Início</a>
+                <a href="#metodo" class="hover:text-[var(--taupe-claro)] transition">Método</a>
+                <a href="#servicos" class="hover:text-[var(--taupe-claro)] transition">Serviços</a>
+                <a href="#sobre" class="hover:text-[var(--taupe-claro)] transition">Sobre</a>
+            </div>
+            <a href="https://wa.me/message/7CMOJZKJRPRKP1" target="_blank" class="bg-[var(--marrom-dark)] text-[#FDFBF7] px-4 py-3 text-[7px] md:text-[8px] font-bold uppercase tracking-[0.15em] hover:bg-[var(--taupe-claro)] transition-all duration-500 rounded-sm shadow-sm">
+                Agendar Diagnóstico
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center pt-24 pb-12 px-6 text-center">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-8 flex justify-center">
+                <img src="LINK_DA_SUA_LOGO_AQUI" alt="Logo Monielly Ferreira" class="h-36 sm:h-44 md:h-64 w-auto object-contain">
+            </div>
+            <span class="text-[var(--taupe-claro)] text-[8px] md:text-[10px] font-bold tracking-[0.4em] md:tracking-[0.5em] uppercase mb-10 block italic">Organização • Segurança • Resultado</span>
+            <h1 class="text-4xl md:text-7xl text-[var(--marrom-dark)] leading-[1.2] md:leading-[1.1] mb-10 font-serif">Controle, Segurança e <br class="hidden md:block"><span class="italic text-[var(--taupe-claro)] font-normal">Planejamento.</span></h1>
+            <p class="text-[11px] md:text-sm text-[var(--cinza-suave)] max-w-xl mx-auto font-light leading-relaxed mb-12 px-4 italic">Gestão impecável e rotinas de lucro sustentáveis para quem busca o próximo nível de liberdade financeira.</p>
+            <div class="w-16 h-px bg-[var(--taupe-claro)] mx-auto opacity-30"></div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Metodologia CLARO (Um abaixo do outro em celular/tablet) -->
+    <section id="metodo" class="py-24 bg-[var(--bege-medium)] px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl italic text-[var(--marrom-dark)] mb-4 font-serif">Metodologia CLARO</h2>
+                <p class="text-[9px] uppercase tracking-[0.4em] text-[var(--taupe-claro)] font-bold">A estrutura da sua transformação</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 max-w-sm lg:max-w-7xl mx-auto">
+                <div class="bg-white p-10 rounded-xl border border-black/5 shadow-sm text-center group">
+                    <span class="letra-metodo font-serif italic group-hover:scale-110 transition duration-500">C</span>
+                    <h4 class="font-bold text-[11px] uppercase tracking-widest mb-3 text-[var(--marrom-dark)]">Clareza</h4>
+                    <p class="text-[10px] text-[var(--cinza-suave)] leading-relaxed font-light">Mapeamento real e diagnóstico profundo da situação financeira atual.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl border border-black/5 shadow-sm text-center group">
+                    <span class="letra-metodo font-serif italic group-hover:scale-110 transition duration-500">L</span>
+                    <h4 class="font-bold text-[11px] uppercase tracking-widest mb-3 text-[var(--marrom-dark)]">Leitura</h4>
+                    <p class="text-[10px] text-[var(--cinza-suave)] leading-relaxed font-light">Análise técnica de dados para identificar gargalos e falhas de caixa.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl border border-black/5 shadow-sm text-center group">
+                    <span class="letra-metodo font-serif italic group-hover:scale-110 transition duration-500">A</span>
+                    <h4 class="font-bold text-[11px] uppercase tracking-widest mb-3 text-[var(--marrom-dark)]">Ação</h4>
+                    <p class="text-[10px] text-[var(--cinza-suave)] leading-relaxed font-light">Execução tática imediata para reverter cenários e ajustar o fluxo.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl border border-black/5 shadow-sm text-center group">
+                    <span class="letra-metodo font-serif italic group-hover:scale-110 transition duration-500">R</span>
+                    <h4 class="font-bold text-[11px] uppercase tracking-widest mb-3 text-[var(--marrom-dark)]">Rotina</h4>
+                    <p class="text-[10px] text-[var(--cinza-suave)] leading-relaxed font-light">Implementação de processos e hábitos financeiros saudáveis e perenes.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl border border-black/5 shadow-sm text-center group">
+                    <span class="letra-metodo font-serif italic group-hover:scale-110 transition duration-500">O</span>
+                    <h4 class="font-bold text-[11px] uppercase tracking-widest mb-3 text-[var(--marrom-dark)]">Otimização</h4>
+                    <p class="text-[10px] text-[var(--cinza-suave)] leading-relaxed font-light">Foco constante em lucratividade, escala e diversificação de investimentos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl italic text-[var(--marrom-dark)] mb-4 font-serif leading-tight">Soluções Estratégicas</h2>
+                <div class="w-12 h-px bg-[var(--taupe-claro)] mx-auto opacity-40 mb-16"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="elegant-card p-10 rounded-2xl flex flex-col items-start">
+                    <h3 class="text-xl font-serif mb-3">Pessoa Física</h3>
+                    <p class="text-[9px] uppercase tracking-[0.2em] text-[var(--taupe-claro)] font-bold mb-6">Sair do Vermelho</p>
+                    <p class="text-xs text-[var(--cinza-suave)] leading-relaxed mb-8 font-light italic flex-grow">Organização absoluta de contas e planejamento tático para quitar dívidas e recuperar sua paz mental.</p>
+                    <a href="https://wa.me/message/7CMOJZKJRPRKP1" target="_blank" class="text-[10px] uppercase tracking-widest font-bold border-b border-[var(--taupe-claro)] text-[var(--taupe-claro)] pb-1 transition">Solicitar Diagnóstico</a>
+                </div>
+                <div class="elegant-card p-10 rounded-2xl flex flex-col items-start">
+                    <h3 class="text-xl font-serif mb-3">Empresas</h3>
+                    <p class="text-[9px] uppercase tracking-[0.2em] text-[var(--taupe-claro)] font-bold mb-6">Gestão Organizacional</p>
+                    <p class="text-xs text-[var(--cinza-suave)] leading-relaxed mb-8 font-light italic flex-grow">Estruturação operacional e análise de lucratividade para empresas que faturam, mas não veem o lucro real.</p>
+                    <a href="https://wa.me/message/7CMOJZKJRPRKP1" target="_blank" class="text-[10px] uppercase tracking-widest font-bold border-b border-[var(--taupe-claro)] text-[var(--taupe-claro)] pb-1 transition">Saber Mais</a>
+                </div>
+                <div class="p-10 rounded-2xl bg-[var(--taupe-claro)] text-[#FDFBF7] shadow-xl flex flex-col items-start">
+                    <h3 class="text-xl font-serif mb-3 text-[#FDFBF7]">BPO Financeiro</h3>
+                    <p class="text-[9px] uppercase tracking-[0.2em] font-bold mb-6 text-[#FDFBF7]/80 italic">Terceirização de Elite</p>
+                    <p class="text-xs text-[#FDFBF7]/90 leading-relaxed mb-8 font-light italic flex-grow">Operação financeira completa em mãos especialistas. Dados precisos para que você foque no crescimento.</p>
+                    <a href="https://jqployt0.forms.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" class="text-[10px] uppercase tracking-widest font-bold border-b border-[#FDFBF7] text-[#FDFBF7] pb-1">Conhecer BPO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre (Texto Atualizado) -->
+    <section id="sobre" class="py-32 bg-[var(--bege-medium)] px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-20 items-center">
+            <div class="photo-frame max-w-[280px] md:max-w-sm mx-auto">
+                <div class="aspect-[4/5] rounded-sm overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition duration-1000">
+                    <img src="https://storage.googleapis.com/static.getliner.com/production/file/user_files/568a0a16-644b-47b2-bd72-358045610815/99661445-6663-42e6-990c-4971c6670e7e.png" alt="Monielly Ferreira" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <div class="text-left">
+                <span class="text-[var(--taupe-claro)] text-[10px] font-bold tracking-[0.5em] uppercase mb-6 block">Fundadora</span>
+                <h2 class="text-3xl md:text-4xl italic font-serif mb-8 text-[var(--marrom-dark)]">Monielly Ferreira</h2>
+                <p class="text-lg text-[var(--taupe-claro)] font-normal italic mb-8 leading-relaxed">Especialista em organização financeira, educadora e empreendedora.</p>
+                <div class="text-[11px] md:text-xs text-[var(--cinza-suave)] font-light leading-loose space-y-6 text-justify">
+                    <p>Minha missão é levar clareza e estrutura para quem se sente sobrecarregado pelos números. Através da M Consultoria Financeira, traduzo o caos em rotinas eficientes, permitindo que meus clientes retomem o controle de suas vidas e empresas.</p>
+                    <p>Acredito que o dinheiro deve ser um aliado do seu propósito. Por isso, uno a precisão da gestão empresarial à sensibilidade do planejamento pessoal, garantindo que cada decisão seja um passo seguro em direção à sua liberdade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA (Atualizado) -->
+    <section class="py-24 text-center bg-[var(--bege-light)] px-6">
+        <h2 class="text-2xl md:text-4xl font-serif mb-10 italic text-[var(--marrom-dark)] leading-snug">Transforme sua gestão e <br>conquiste a liberdade financeira.</h2>
+        <a href="https://wa.me/message/7CMOJZKJRPRKP1" target="_blank" class="inline-block bg-[var(--marrom-dark)] text-[#FDFBF7] px-10 py-5 text-[9px] md:text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-[var(--taupe-claro)] transition-all duration-500 rounded-sm shadow-lg">Agendar Diagnóstico Agora</a>
+    </section>
+
+    <!-- Footer (Atualizado) -->
+    <footer class="py-20 text-center border-t border-[var(--taupe-claro)]/10 bg-[var(--bege-light)] px-6">
+        <div class="flex flex-col items-center">
+            <span class="text-2xl uppercase tracking-[0.3em] font-serif font-semibold text-[var(--marrom-dark)]">M</span>
+            <span class="text-[9px] uppercase tracking-[0.4em] text-[var(--taupe-claro)] font-bold italic mt-4 block">Consultoria Financeira</span>
+        </div>
+        <p class="text-[9px] uppercase tracking-widest text-[var(--cinza-suave)] mt-12 font-light italic">© 2024 • M Consultoria Financeira • Gestão Estratégica</p>
+    </footer>
+
+</body>
+</html>
